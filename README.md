@@ -15,7 +15,7 @@ B.Tech CS student focused on defensive security. I work through SIEM labs, malwa
 
 ## Lab Experience
 
-### Lab Toolkit
+![Lab Toolkit](https://img.shields.io/badge/Lab_Toolkit-2ea44f?style=for-the-badge)
 <div align="center">
 
 ![Wazuh](https://img.shields.io/badge/Wazuh-3595F9?style=for-the-badge&logo=wazuh&logoColor=white)
