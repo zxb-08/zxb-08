@@ -9,10 +9,7 @@
 ---
 
 ## About
-
-I'm a B.Tech CS student who learns security by breaking down real traffic, real alerts, and real attacks, then writing up what I find.
-
-Right now that means tracing malware through packet captures, tuning a Wazuh SIEM in my home lab, and working through the TryHackMe SOC path. Aiming for a career on the blue team.
+B.Tech CS student focused on defensive security. I work through SIEM labs, malware traffic analysis, and CTFs, sharpening my cybersecurity skills with every lab 
 
 ---
 
