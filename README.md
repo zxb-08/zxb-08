@@ -28,7 +28,6 @@ B.Tech CS student focused on defensive security. I work through SIEM labs, malwa
 
 </div>
 
-</div>
 
 ### Fundamentals
 
