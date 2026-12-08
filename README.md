@@ -13,33 +13,21 @@ B.Tech CS student focused on defensive security. I work through SIEM labs, malwa
 
 
 
-## CERTIFICATION
-
-| Certificate | Issuer | Completed | Verify |
-|:--|:--|:--|:--|
-| ![Pre Security](https://img.shields.io/badge/TryHackMe-Pre%20Security-22c55e?logo=tryhackme&logoColor=white) | TryHackMe | Aug 2026 | [THM-9BZ11YLKEL](https://tryhackme.com/certificate/THM-9BZ11YLKEL) |
-| ![Cyber Security 101](https://img.shields.io/badge/TryHackMe-Cyber%20Security%20101-22c55e?logo=tryhackme&logoColor=white) | TryHackMe | Oct 2026 | [THM-BZ5TUMPJE2](https://tryhackme.com/certificate/THM-BZ5TUMPJE2) |
-| [![Downtime](https://img.shields.io/badge/TryHackMe-Downtime-22c55e?logo=tryhackme&logoColor=white)](https://tryhackme.com/) | TryHackMe | Oct 2026 | [THM-DHWHYHFAMW](https://github.com/zxb-08/zxb-08/blob/main/Certifications/README.md) |
 
 ---
-Lab Experience
+## Lab Experience
 
-Lab Toolkit
+### Lab Toolkit
 Wazuh | Splunk | Wireshark | Nmap | Linux CLI | PowerShell
 
-Fundamentals
+## Fundamentals
 
-    Log analysis, alert triage, incident response, digital forensics
-
-    TCP/IP, DNS, HTTP, packet analysis
-
-    Hashing, encryption, TLS, SSH, VPNs, CIA triad
-
-    Security principles, access control concepts, network security
-
-    Business continuity, disaster recovery, security operations
-
-    Active Directory basics
+Log analysis, alert triage, incident response, digital forensics
+TCP/IP, DNS, HTTP, packet analysis
+Hashing, encryption, TLS, SSH, VPNs, CIA triad
+Security principles, access control concepts, network security
+Business continuity, disaster recovery, security operations
+Active Directory basics
 
 ## CONNECT
 
@@ -50,3 +38,11 @@ Fundamentals
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zabiullahmehdi@gmail.com)
 
 </div>
+
+## CERTIFICATION
+
+| Certificate | Issuer | Completed | Verify |
+|:--|:--|:--|:--|
+| ![Pre Security](https://img.shields.io/badge/TryHackMe-Pre%20Security-22c55e?logo=tryhackme&logoColor=white) | TryHackMe | Aug 2026 | [THM-9BZ11YLKEL](https://tryhackme.com/certificate/THM-9BZ11YLKEL) |
+| ![Cyber Security 101](https://img.shields.io/badge/TryHackMe-Cyber%20Security%20101-22c55e?logo=tryhackme&logoColor=white) | TryHackMe | Oct 2026 | [THM-BZ5TUMPJE2](https://tryhackme.com/certificate/THM-BZ5TUMPJE2) |
+| [![Downtime](https://img.shields.io/badge/TryHackMe-Downtime-22c55e?logo=tryhackme&logoColor=white)](https://tryhackme.com/) | TryHackMe | Oct 2026 | [THM-DHWHYHFAMW](https://github.com/zxb-08/zxb-08/blob/main/Certifications/README.md) |
