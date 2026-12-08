@@ -6,23 +6,13 @@
 ▀▀▀▀▀▀▀▀▀ ▀▀▀   ▀▀▀ ▀▀▀▀▀▀▀   ▀▀▀▀▀▀▀   ▀▀▀▀▀▀▀
 ```
 
-<div align="center">
-
-![Status](https://img.shields.io/badge/STATUS-LEARNING_IN_PUBLIC-8b5cf6?style=for-the-badge&labelColor=0b1020)
-![Focus](https://img.shields.io/badge/FOCUS-SOC_%2F_DFIR-06b6d4?style=for-the-badge&labelColor=0b1020)
-![Location](https://img.shields.io/badge/BASED_IN-HYDERABAD-f43f5e?style=for-the-badge&labelColor=0b1020)
-
-</div>
-
 ---
 
 ## About
 
-B.Tech CS student building real cybersecurity skills through hands-on labs, traffic analysis, and public write-ups.
+I'm a B.Tech CS student who learns security by breaking down real traffic, real alerts, and real attacks, then writing up what I find.
 
-- **Working on:** Wazuh SIEM home lab, Wireshark traffic analysis
-- **Learning:** Malware traffic analysis, network forensics, TryHackMe SOC path
-- **Collaborating on:** Open-source security tools, CTF write-ups, vulnerability assessment projects
+Right now that means tracing malware through packet captures, tuning a Wazuh SIEM in my home lab, and working through the TryHackMe SOC path. Aiming for a career on the blue team.
 
 ---
 
