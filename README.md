@@ -17,12 +17,12 @@ B.Tech CS student focused on defensive security. I work through SIEM labs, malwa
 
 ### Lab Toolkit
 
-<img src="https://img.shields.io/badge/Wazuh-3595F9?style=flat-square&logo=wazuh&logoColor=white" height="40">
-<img src="https://img.shields.io/badge/Splunk-ED0080?style=flat-square&logo=splunk&logoColor=white" height="40">
-<img src="https://img.shields.io/badge/Wireshark-395DAA?style=flat-square&logo=wireshark&logoColor=white" height="40">
-<img src="https://img.shields.io/badge/Nmap-5C5BD2?style=flat-square&logo=nmap&logoColor=white" height="40">
-<img src="https://img.shields.io/badge/Linux_CLI-FCC624?style=flat-square&logo=linux&logoColor=black" height="40">
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" height="40">
+![Wazuh](https://img.shields.io/badge/Wazuh-3595F9?style=flat-square&logo=wazuh&logoColor=white&logoWidth=30)
+![Splunk](https://img.shields.io/badge/Splunk-ED0080?style=flat-square&logo=splunk&logoColor=white&logoWidth=30)
+![Wireshark](https://img.shields.io/badge/Wireshark-395DAA?style=flat-square&logo=wireshark&logoColor=white&logoWidth=30)
+![Nmap](https://img.shields.io/badge/Nmap-5C5BD2?style=flat-square&logo=nmap&logoColor=white&logoWidth=30)
+![Linux](https://img.shields.io/badge/Linux_CLI-FCC624?style=flat-square&logo=linux&logoColor=black&logoWidth=30)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white&logoWidth=30)
 
 ### Fundamentals
 
