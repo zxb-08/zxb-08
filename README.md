@@ -12,6 +12,15 @@
 B.Tech CS student focused on defensive security. I work through SIEM labs, malware traffic analysis, and CTFs, upgrading cybersec skills
 
 ---
+## Connect
+
+<div align="center">
+
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/758280372604895242)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/zxb)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zabiullahmehdi@gmail.com)
+
+</div>
 
 
 
@@ -49,12 +58,3 @@ B.Tech CS student focused on defensive security. I work through SIEM labs, malwa
 
 ---
 
-## Connect
-
-<div align="center">
-
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/758280372604895242)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/zxb)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zabiullahmehdi@gmail.com)
-
-</div>
