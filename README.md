@@ -11,41 +11,7 @@
 ## ABOUT
 B.Tech CS student focused on defensive security. I work through SIEM labs, malware traffic analysis, and CTFs, upgrading cybersec skills
 
-## CONNECT
 
-<div align="center">
-
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/758280372604895242)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/zxb)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zabiullahmehdi@gmail.com)
-
-</div>
-
-
-## LABS
-### Toolkit
-<div align="center">
-
-![Wazuh](https://img.shields.io/badge/Wazuh-3595F9?style=for-the-badge&logo=wazuh&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-ED0080?style=for-the-badge&logo=splunk&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-395DAA?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-5C5BD2?style=for-the-badge&logo=nmap&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_CLI-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-
-</div>
-
-
-### Fundamentals
-
-- Log analysis, alert triage, incident response, digital forensics
-- TCP/IP, DNS, HTTP, packet analysis
-- Hashing, encryption, TLS, SSH, VPNs, CIA triad
-- Security principles, access control concepts, network security
-- Business continuity, disaster recovery, security operations
-- Active Directory basics
-
----
 
 ## CERTIFICATION
 
@@ -56,4 +22,31 @@ B.Tech CS student focused on defensive security. I work through SIEM labs, malwa
 | [![Downtime](https://img.shields.io/badge/TryHackMe-Downtime-22c55e?logo=tryhackme&logoColor=white)](https://tryhackme.com/) | TryHackMe | Oct 2026 | [THM-DHWHYHFAMW](https://github.com/zxb-08/zxb-08/blob/main/Certifications/README.md) |
 
 ---
+Lab Experience
 
+Lab Toolkit
+Wazuh | Splunk | Wireshark | Nmap | Linux CLI | PowerShell
+
+Fundamentals
+
+    Log analysis, alert triage, incident response, digital forensics
+
+    TCP/IP, DNS, HTTP, packet analysis
+
+    Hashing, encryption, TLS, SSH, VPNs, CIA triad
+
+    Security principles, access control concepts, network security
+
+    Business continuity, disaster recovery, security operations
+
+    Active Directory basics
+
+## CONNECT
+
+<div align="center">
+
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/758280372604895242)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/zxb)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zabiullahmehdi@gmail.com)
+
+</div>
