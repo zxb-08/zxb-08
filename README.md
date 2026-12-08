@@ -9,7 +9,7 @@
 ---
 
 ## About
-B.Tech CS student focused on defensive security. I work through SIEM labs, malware traffic analysis, and CTFs, sharpening my cybersecurity skills with every lab 
+B.Tech CS student focused on defensive security. I work through SIEM labs, malware traffic analysis, and CTFs, upgrading cybersec skills
 
 ---
 
