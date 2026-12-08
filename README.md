@@ -8,11 +8,10 @@
 
 ---
 
-## About
+## ABOUT
 B.Tech CS student focused on defensive security. I work through SIEM labs, malware traffic analysis, and CTFs, upgrading cybersec skills
 
----
-## Connect
+## CONNECT
 
 <div align="center">
 
@@ -23,7 +22,7 @@ B.Tech CS student focused on defensive security. I work through SIEM labs, malwa
 </div>
 
 
-
+## LABS
 ### Toolkit
 <div align="center">
 
@@ -48,7 +47,7 @@ B.Tech CS student focused on defensive security. I work through SIEM labs, malwa
 
 ---
 
-## Certifications
+## CERTIFICATION
 
 | Certificate | Issuer | Completed | Verify |
 |:--|:--|:--|:--|
