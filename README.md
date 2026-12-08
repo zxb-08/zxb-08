@@ -18,25 +18,17 @@
 
 ---
 
-## `$ whoami`
+## About
 
-```text
-name   : zxb1
-role   : B.Tech CS student | aspiring SOC analyst
-mode   : hands-on labs, traffic analysis, public write-ups
-```
+B.Tech CS student building real cybersecurity skills through hands-on labs, traffic analysis, and public write-ups.
 
-## `$ cat now.log`
-
-```yaml
-working_on    : Wazuh SIEM home lab, Wireshark traffic analysis
-learning      : malware traffic analysis, network forensics, TryHackMe SOC path
-collaborating : open-source security tools, CTF write-ups, vulnerability assessment projects
-```
+- **Working on:** Wazuh SIEM home lab, Wireshark traffic analysis
+- **Learning:** Malware traffic analysis, network forensics, TryHackMe SOC path
+- **Collaborating on:** Open-source security tools, CTF write-ups, vulnerability assessment projects
 
 ---
 
-## `$ ls ~/labs`
+## Lab Experience
 
 ### Lab Toolkit
 
@@ -58,40 +50,7 @@ collaborating : open-source security tools, CTF write-ups, vulnerability assessm
 
 ---
 
-## `$ ./projects --featured`
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🔑 [Webhook Keylogger Detection](https://github.com/zxb-08/webhook-keylogger-detection)
-Detects keyloggers that exfiltrate data through webhooks.
-
-`Python`
-
-</td>
-<td width="33%" valign="top">
-
-### 📉 [SIEM Alert Noise Analysis](https://github.com/zxb-08/signal-vs-noise)
-Research on false positives in a Splunk SIEM lab.
-
-`Splunk`
-
-</td>
-<td width="33%" valign="top">
-
-### 🧠 [Local LLM Cyber Benchmark](https://github.com/zxb-08/local-llm-cyber-benchmark)
-Benchmarks local LLMs on SOC tasks and cyber knowledge.
-
-`Ollama`
-
-</td>
-</tr>
-</table>
-
----
-
-## `$ cat certs.txt`
+## Certifications
 
 | Certificate | Issuer | Completed | Verify |
 |:--|:--|:--|:--|
@@ -101,25 +60,12 @@ Benchmarks local LLMs on SOC tasks and cyber knowledge.
 
 ---
 
-## `$ git log --stats`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=zxb-08&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zxb-08&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-
-</div>
-
----
-
-## `$ contact --open`
+## Connect
 
 <div align="center">
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/758280372604895242)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/zxb)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zabiullahmehdi@gmail.com)
-
-<sub>`exit 0`</sub>
 
 </div>
