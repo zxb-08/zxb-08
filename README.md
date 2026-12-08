@@ -8,11 +8,9 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=SOC+analyst+in+training;I+read+packets+and+write+it+all+up;Hands-on+labs.+Public+write-ups." alt="typing banner" />
-
-![Status](https://img.shields.io/badge/status-learning_in_public-00ff9c?style=flat-square&labelColor=0d1117)
-![Focus](https://img.shields.io/badge/focus-SOC_%2F_DFIR-00b8ff?style=flat-square&labelColor=0d1117)
-![Location](https://img.shields.io/badge/based_in-Hyderabad-ff6b6b?style=flat-square&labelColor=0d1117)
+![Status](https://img.shields.io/badge/STATUS-LEARNING_IN_PUBLIC-8b5cf6?style=for-the-badge&labelColor=0b1020)
+![Focus](https://img.shields.io/badge/FOCUS-SOC_%2F_DFIR-06b6d4?style=for-the-badge&labelColor=0b1020)
+![Location](https://img.shields.io/badge/BASED_IN-HYDERABAD-f43f5e?style=for-the-badge&labelColor=0b1020)
 
 </div>
 
