@@ -21,7 +21,7 @@ Currently building my home lab to practice detection.
 ![Wazuh](https://img.shields.io/badge/Wazuh-4A4A4A?style=for-the-badge&logo=wazuh&logoColor=white)
 ![Splunk](https://img.shields.io/badge/Splunk-4A4A4A?style=for-the-badge&logo=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-4A4A4A?style=for-the-badge&logo=white)
-![Linux](https://img.shields.io/badge/Linux_CLI-4A4A4A?style=for-the-badge&logo=white)
+![Linux](https://img.shields.io/badge/Linux_CLI-4A4A4A?style=for-the-badge&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-4A4A4A?style=for-the-badge&logo=powershell&logoColor=white)
 
 ### Fundamentals
