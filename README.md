@@ -41,6 +41,6 @@ Currently building my home lab to practice detection.
 | TryHackMe Downtime | TryHackMe | Oct 2026 | [THM-DHWHYHFAMW](https://tryhackme.com/p/zxb) |
 
 ### Connect
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zabiullahmehdi@gmail.com)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/758280372604895242)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/zxb)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zabiullahmehdi@gmail.com)
